@@ -1093,6 +1093,15 @@
     // 初期表示：サンプル入りの1行
     createRow({ name: "", age: "", life: "", unit: "month", count: "", hours: "" });
   </script>
+
+  <!-- ===== Vercel Web Analytics（アクセス数計測） =====
+       Vercelにデプロイ後、ダッシュボードの Analytics で「Enable」を押すと
+       /_vercel/insights/script.js が自動配信され、訪問数・ページビューが記録されます。
+       ※ ローカル(localhost)では /_vercel/... が無いため404になりますが、本番では正常に動きます。 -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 
 </html>
