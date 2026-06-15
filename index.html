@@ -777,7 +777,7 @@
       const countInput = row.querySelector(".in-count");
       const suffix = row.querySelector(".freq-suffix");
       function toggleCount() {
-        const hide = !UNITS[unitSelect.value].needsCount; // 毎日なら隠す
+        const hide = !UNITS[unitSelect.value].needsCount; // 毎日な���隠す
         countInput.style.display = hide ? "none" : "";
         suffix.style.display = hide ? "none" : "";
       }
@@ -1094,14 +1094,13 @@
     createRow({ name: "", age: "", life: "", unit: "month", count: "", hours: "" });
   </script>
 
-  <!-- ===== Vercel Web Analytics（アクセス数計測） =====
-       Vercelにデプロイ後、ダッシュボードの Analytics で「Enable」を押すと
-       /_vercel/insights/script.js が自動配信され、訪問数・ページビューが記録されます。
-       ※ ローカル(localhost)では /_vercel/... が無いため404になりますが、本番では正常に動きます。 -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  <!-- ===== Vercel Web Analytics =====
+       Using @vercel/analytics package for tracking page views and analytics.
+       This will automatically track visits when deployed to Vercel. -->
+  <script type="module">
+    import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/dist/index.js';
+    inject();
   </script>
-  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 
 </html>
