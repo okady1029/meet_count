@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls -la /Users/okady/code/website/meet_Count 2>/dev/null && echo \"---\" && ls /Users/okady/code/website/ 2>/dev/null)"
+      "Bash(ls -la /Users/okady/code/website/meet_Count 2>/dev/null && echo \"---\" && ls /Users/okady/code/website/ 2>/dev/null)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}, size %{size_download} bytes\\\\n\" http://localhost:4178/ogp.jpg)"
     ]
   }
 }
